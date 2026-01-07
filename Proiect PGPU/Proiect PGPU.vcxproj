@@ -83,6 +83,7 @@
   </ItemDefinitionGroup>
   <ItemGroup>
     <CudaCompile Include="GPU0.cu" />
+    <CudaCompile Include="GPU1.cu" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="CPU.cpp" />

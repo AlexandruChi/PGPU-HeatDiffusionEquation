@@ -15,6 +15,7 @@
 using namespace std;
 
 namespace GPU {
+	/* No optimisations */
 	namespace optimization0 {
 		cudaError_t heatDiffusionWithCuda(const double* input, double* output, double* constant, double alpha, double heatCapacity, double dt, size_t iterations, unsigned int width, unsigned int height, unsigned int kernelBlockSizeX, unsigned int kernerlBlockSizeY);
 

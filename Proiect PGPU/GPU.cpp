@@ -2,7 +2,7 @@
 #include <iostream>
 
 namespace GPU {
-	constexpr unsigned int nrOptimizations = 1;
+	constexpr unsigned int nrOptimizations = 2;
 
 	constexpr unsigned int KERNEL_BLOCK_SIZE_X = 32;
 	constexpr unsigned int KERNEL_BLOCK_SIZE_Y = 32;
@@ -24,7 +24,7 @@ namespace GPU {
 
 	heatDiffusionWithCudaFunctionInfo heatDiffusionWithCudaArray[nrOptimizations] = {
 		{optimization0::heatDiffusionWithCuda, "no optimizations"},
-		//{optimization1::heatDiffusionWithCuda, "..."},
+		{optimization1::heatDiffusionWithCuda, "shared memory"}
 		//{optimization2::heatDiffusionWithCuda, "..."}
 	};
 }
